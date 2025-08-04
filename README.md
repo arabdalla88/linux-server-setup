@@ -39,7 +39,7 @@ chmod +x install.sh
 #4-Follow the prompts (e.g., enter new username).
 
 
-#🗒️ Output
+## 🗒️ Output
 
 -After running, Nginx will be installed and running.
 
@@ -49,7 +49,7 @@ chmod +x install.sh
 
 
 
-#🔐 Notes
+## 🔐 Notes
 
 -Always avoid working as root user directly.
 
