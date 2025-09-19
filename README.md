@@ -16,12 +16,13 @@ A simple guide and scripts to help you set up your own Linux server environment 
 
 ## 📁 Folder Structure
 
+```
 linux-server-setup/
 ├── install.sh # Main installation script
 ├── config/ # Configuration files (e.g., nginx.conf)
 ├── setup-user.sh # User creation and permissions
 └── README.md # Project documentation
-
+```
 
 ## 🛠️ Requirements
 
@@ -35,17 +36,20 @@ linux-server-setup/
 
 Clone the repository:
 
-```bash
+```
 git clone https://github.com/arabdalla88/linux-server-setup.git
 cd linux-server-setup
-Run the setup script:
+```
 
+# Run the setup script:
+```
 sudo bash install.sh
+```
 ⚠️ Make sure to review the script before running it.
 
-👨‍💻 Author
+## 👨‍💻 Author
 Abdulrahman Abdullah
 GitHub: @arabdalla88
 
-📜 License
+## 📜 License
 This project is licensed under the MIT License.
